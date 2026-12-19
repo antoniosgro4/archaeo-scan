@@ -1,5 +1,5 @@
 // Guscio dell'app e rilievo conservati sul telefono: dopo la prima apertura funziona senza rete.
-const V="guscio-b84f1da43f",DATI="rilievo",FILES=["./", "app.css", "app.js", "dati.json", "icona-180.png", "icona-192.png", "icona-512.png", "leaflet.css", "leaflet.js", "manifest.webmanifest", "rilievo.json"];
+const V="guscio-c8a5cdffd1",DATI="rilievo",FILES=["./", ".gitattributes", "app.css", "app.js", "dati.json", "icona-180.png", "icona-192.png", "icona-512.png", "leaflet.css", "leaflet.js", "manifest.webmanifest", "rilievo.json"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(V).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:"reload"})))).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith("guscio-")&&k!=V)await caches.delete(k);
   const r=await caches.match("rilievo.json"),ok=r?new Set(Object.values(await r.json()).map(p=>new URL(p.f,self.registration.scope).href)):null,c=await caches.open(DATI);   // pacchetti di versioni precedenti

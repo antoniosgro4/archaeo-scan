@@ -1,17 +1,17 @@
 # Archaeo Scan per iPhone
 
-Mappa LiDAR e anomalie del terreno di Santa Lucia del Mela (ME), consultabili dal telefono anche senza rete. Le anomalie sono **ipotesi da verificare, non scoperte archeologiche**.
+Mappa LiDAR e anomalie del terreno di Santa Lucia del Mela (ME) e dei 12 comuni confinanti, consultabili dal telefono anche senza rete. Le anomalie sono **ipotesi da verificare, non scoperte archeologiche**.
 
 ## Metterla sull'iPhone
 
 1. Apri l'indirizzo dell'app in **Safari**.
 2. Tocca **Condividi**, poi **Aggiungi alla schermata Home**.
-3. Apri l'app dall'icona, vai in **Info** e tocca **Scarica tutto il rilievo** (72 MB, meglio con il Wi-Fi).
+3. Apri l'app dall'icona, vai in **Info** e tocca **Scarica il rilievo**, di tutta l'area o di un solo comune (meglio con il Wi-Fi).
 
 ## Uso
 
 - **Barra gialla**: trascinala per scoprire il rilievo LiDAR sotto la foto aerea. Gli strati si scelgono in «Strati».
-- **Elenco**: anomalie per priorità o dalle più vicine a te.
+- **Elenco**: anomalie per comune, per priorità o dalle più vicine a te.
 - **Scheda**: spiegazioni alternative, confronto fra immagini, indicazioni stradali, note personali.
 
 Posizione e note restano sul telefono. Ortofoto e carta IGM arrivano dai server della Regione Siciliana e servono la rete.
